@@ -1,0 +1,18 @@
+{
+ "template": "minecraft:stone",
+ "properties": {
+  "hardness": 3.5,
+  "sounds": "minecraft:stone"
+ },
+ "state_properties": {
+  "facing": {
+   "type": "enum",
+   "values": [
+    "north",
+    "south",
+    "east",
+    "west"
+   ]
+  }
+ }
+}

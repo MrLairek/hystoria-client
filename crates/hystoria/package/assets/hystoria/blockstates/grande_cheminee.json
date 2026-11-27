@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "hystoria:block/grande_cheminee"
+  },
+  "facing=east": {
+   "model": "hystoria:block/grande_cheminee",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "hystoria:block/grande_cheminee",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "hystoria:block/grande_cheminee",
+   "y": 270
+  }
+ }
+}

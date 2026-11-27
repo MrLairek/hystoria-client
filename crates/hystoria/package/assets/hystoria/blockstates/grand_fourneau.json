@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "hystoria:block/grand_fourneau",
+   "y": 90
+  },
+  "facing=east": {
+   "model": "hystoria:block/grand_fourneau",
+   "y": 180
+  },
+  "facing=south": {
+   "model": "hystoria:block/grand_fourneau",
+   "y": 270
+  },
+  "facing=west": {
+   "model": "hystoria:block/grand_fourneau"
+  }
+ }
+}

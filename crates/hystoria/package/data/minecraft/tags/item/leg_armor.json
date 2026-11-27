@@ -1,0 +1,10 @@
+{
+ "replace": false,
+ "values": [
+  "hystoria:jambieres_argent",
+  "hystoria:jambieres_electrum",
+  "hystoria:jambieres_acier_trempe",
+  "hystoria:jambieres_mythril",
+  "hystoria:jambieres_mythril_argent"
+ ]
+}

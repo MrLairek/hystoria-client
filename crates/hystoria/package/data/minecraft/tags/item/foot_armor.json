@@ -1,0 +1,10 @@
+{
+ "replace": false,
+ "values": [
+  "hystoria:bottes_argent",
+  "hystoria:bottes_electrum",
+  "hystoria:bottes_acier_trempe",
+  "hystoria:bottes_mythril",
+  "hystoria:bottes_mythril_argent"
+ ]
+}
