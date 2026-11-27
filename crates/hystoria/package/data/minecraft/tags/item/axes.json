@@ -1,0 +1,10 @@
+{
+ "replace": false,
+ "values": [
+  "hystoria:hache_argent",
+  "hystoria:hache_electrum",
+  "hystoria:hache_acier_trempe",
+  "hystoria:hache_mythril",
+  "hystoria:hache_mythril_argent"
+ ]
+}

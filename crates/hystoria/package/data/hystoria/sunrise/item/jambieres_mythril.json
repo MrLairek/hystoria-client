@@ -1,0 +1,30 @@
+{
+ "template": "minecraft:iron_leggings",
+ "components": {
+  "minecraft:max_damage": 495,
+  "minecraft:repairable": {
+   "items": "hystoria:lingot_mythril"
+  },
+  "minecraft:attribute_modifiers": [
+   {
+    "type": "minecraft:armor",
+    "id": "minecraft:armor.leggings",
+    "amount": 6,
+    "operation": "add_value",
+    "slot": "legs"
+   },
+   {
+    "type": "minecraft:armor_toughness",
+    "id": "minecraft:armor.leggings",
+    "amount": 2,
+    "operation": "add_value",
+    "slot": "legs"
+   }
+  ],
+  "minecraft:equippable": {
+   "slot": "legs",
+   "asset_id": "hystoria:mythril",
+   "equip_sound": "minecraft:item.armor.equip_diamond"
+  }
+ }
+}

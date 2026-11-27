@@ -1,0 +1,340 @@
+{
+ "variants": {
+  "contenu=vide,facing=north,metal=argent": {
+   "model": "hystoria:block/table_coulee_vide",
+   "y": 0
+  },
+  "contenu=liquide,facing=north,metal=argent": {
+   "model": "hystoria:block/table_coulee_liquide",
+   "y": 0
+  },
+  "contenu=fige,facing=north,metal=argent": {
+   "model": "hystoria:block/table_coulee_fige_argent",
+   "y": 0
+  },
+  "contenu=vide,facing=north,metal=mythril": {
+   "model": "hystoria:block/table_coulee_vide",
+   "y": 0
+  },
+  "contenu=liquide,facing=north,metal=mythril": {
+   "model": "hystoria:block/table_coulee_liquide",
+   "y": 0
+  },
+  "contenu=fige,facing=north,metal=mythril": {
+   "model": "hystoria:block/table_coulee_fige_mythril",
+   "y": 0
+  },
+  "contenu=vide,facing=north,metal=electrum": {
+   "model": "hystoria:block/table_coulee_vide",
+   "y": 0
+  },
+  "contenu=liquide,facing=north,metal=electrum": {
+   "model": "hystoria:block/table_coulee_liquide",
+   "y": 0
+  },
+  "contenu=fige,facing=north,metal=electrum": {
+   "model": "hystoria:block/table_coulee_fige_electrum",
+   "y": 0
+  },
+  "contenu=vide,facing=north,metal=acier_trempe": {
+   "model": "hystoria:block/table_coulee_vide",
+   "y": 0
+  },
+  "contenu=liquide,facing=north,metal=acier_trempe": {
+   "model": "hystoria:block/table_coulee_liquide",
+   "y": 0
+  },
+  "contenu=fige,facing=north,metal=acier_trempe": {
+   "model": "hystoria:block/table_coulee_fige_acier_trempe",
+   "y": 0
+  },
+  "contenu=vide,facing=north,metal=mythril_argent": {
+   "model": "hystoria:block/table_coulee_vide",
+   "y": 0
+  },
+  "contenu=liquide,facing=north,metal=mythril_argent": {
+   "model": "hystoria:block/table_coulee_liquide",
+   "y": 0
+  },
+  "contenu=fige,facing=north,metal=mythril_argent": {
+   "model": "hystoria:block/table_coulee_fige_mythril_argent",
+   "y": 0
+  },
+  "contenu=vide,facing=north,metal=or": {
+   "model": "hystoria:block/table_coulee_vide",
+   "y": 0
+  },
+  "contenu=liquide,facing=north,metal=or": {
+   "model": "hystoria:block/table_coulee_liquide",
+   "y": 0
+  },
+  "contenu=fige,facing=north,metal=or": {
+   "model": "hystoria:block/table_coulee_fige_or",
+   "y": 0
+  },
+  "contenu=vide,facing=north,metal=fer": {
+   "model": "hystoria:block/table_coulee_vide",
+   "y": 0
+  },
+  "contenu=liquide,facing=north,metal=fer": {
+   "model": "hystoria:block/table_coulee_liquide",
+   "y": 0
+  },
+  "contenu=fige,facing=north,metal=fer": {
+   "model": "hystoria:block/table_coulee_fige_fer",
+   "y": 0
+  },
+  "contenu=vide,facing=east,metal=argent": {
+   "model": "hystoria:block/table_coulee_vide",
+   "y": 90
+  },
+  "contenu=liquide,facing=east,metal=argent": {
+   "model": "hystoria:block/table_coulee_liquide",
+   "y": 90
+  },
+  "contenu=fige,facing=east,metal=argent": {
+   "model": "hystoria:block/table_coulee_fige_argent",
+   "y": 90
+  },
+  "contenu=vide,facing=east,metal=mythril": {
+   "model": "hystoria:block/table_coulee_vide",
+   "y": 90
+  },
+  "contenu=liquide,facing=east,metal=mythril": {
+   "model": "hystoria:block/table_coulee_liquide",
+   "y": 90
+  },
+  "contenu=fige,facing=east,metal=mythril": {
+   "model": "hystoria:block/table_coulee_fige_mythril",
+   "y": 90
+  },
+  "contenu=vide,facing=east,metal=electrum": {
+   "model": "hystoria:block/table_coulee_vide",
+   "y": 90
+  },
+  "contenu=liquide,facing=east,metal=electrum": {
+   "model": "hystoria:block/table_coulee_liquide",
+   "y": 90
+  },
+  "contenu=fige,facing=east,metal=electrum": {
+   "model": "hystoria:block/table_coulee_fige_electrum",
+   "y": 90
+  },
+  "contenu=vide,facing=east,metal=acier_trempe": {
+   "model": "hystoria:block/table_coulee_vide",
+   "y": 90
+  },
+  "contenu=liquide,facing=east,metal=acier_trempe": {
+   "model": "hystoria:block/table_coulee_liquide",
+   "y": 90
+  },
+  "contenu=fige,facing=east,metal=acier_trempe": {
+   "model": "hystoria:block/table_coulee_fige_acier_trempe",
+   "y": 90
+  },
+  "contenu=vide,facing=east,metal=mythril_argent": {
+   "model": "hystoria:block/table_coulee_vide",
+   "y": 90
+  },
+  "contenu=liquide,facing=east,metal=mythril_argent": {
+   "model": "hystoria:block/table_coulee_liquide",
+   "y": 90
+  },
+  "contenu=fige,facing=east,metal=mythril_argent": {
+   "model": "hystoria:block/table_coulee_fige_mythril_argent",
+   "y": 90
+  },
+  "contenu=vide,facing=east,metal=or": {
+   "model": "hystoria:block/table_coulee_vide",
+   "y": 90
+  },
+  "contenu=liquide,facing=east,metal=or": {
+   "model": "hystoria:block/table_coulee_liquide",
+   "y": 90
+  },
+  "contenu=fige,facing=east,metal=or": {
+   "model": "hystoria:block/table_coulee_fige_or",
+   "y": 90
+  },
+  "contenu=vide,facing=east,metal=fer": {
+   "model": "hystoria:block/table_coulee_vide",
+   "y": 90
+  },
+  "contenu=liquide,facing=east,metal=fer": {
+   "model": "hystoria:block/table_coulee_liquide",
+   "y": 90
+  },
+  "contenu=fige,facing=east,metal=fer": {
+   "model": "hystoria:block/table_coulee_fige_fer",
+   "y": 90
+  },
+  "contenu=vide,facing=south,metal=argent": {
+   "model": "hystoria:block/table_coulee_vide",
+   "y": 180
+  },
+  "contenu=liquide,facing=south,metal=argent": {
+   "model": "hystoria:block/table_coulee_liquide",
+   "y": 180
+  },
+  "contenu=fige,facing=south,metal=argent": {
+   "model": "hystoria:block/table_coulee_fige_argent",
+   "y": 180
+  },
+  "contenu=vide,facing=south,metal=mythril": {
+   "model": "hystoria:block/table_coulee_vide",
+   "y": 180
+  },
+  "contenu=liquide,facing=south,metal=mythril": {
+   "model": "hystoria:block/table_coulee_liquide",
+   "y": 180
+  },
+  "contenu=fige,facing=south,metal=mythril": {
+   "model": "hystoria:block/table_coulee_fige_mythril",
+   "y": 180
+  },
+  "contenu=vide,facing=south,metal=electrum": {
+   "model": "hystoria:block/table_coulee_vide",
+   "y": 180
+  },
+  "contenu=liquide,facing=south,metal=electrum": {
+   "model": "hystoria:block/table_coulee_liquide",
+   "y": 180
+  },
+  "contenu=fige,facing=south,metal=electrum": {
+   "model": "hystoria:block/table_coulee_fige_electrum",
+   "y": 180
+  },
+  "contenu=vide,facing=south,metal=acier_trempe": {
+   "model": "hystoria:block/table_coulee_vide",
+   "y": 180
+  },
+  "contenu=liquide,facing=south,metal=acier_trempe": {
+   "model": "hystoria:block/table_coulee_liquide",
+   "y": 180
+  },
+  "contenu=fige,facing=south,metal=acier_trempe": {
+   "model": "hystoria:block/table_coulee_fige_acier_trempe",
+   "y": 180
+  },
+  "contenu=vide,facing=south,metal=mythril_argent": {
+   "model": "hystoria:block/table_coulee_vide",
+   "y": 180
+  },
+  "contenu=liquide,facing=south,metal=mythril_argent": {
+   "model": "hystoria:block/table_coulee_liquide",
+   "y": 180
+  },
+  "contenu=fige,facing=south,metal=mythril_argent": {
+   "model": "hystoria:block/table_coulee_fige_mythril_argent",
+   "y": 180
+  },
+  "contenu=vide,facing=south,metal=or": {
+   "model": "hystoria:block/table_coulee_vide",
+   "y": 180
+  },
+  "contenu=liquide,facing=south,metal=or": {
+   "model": "hystoria:block/table_coulee_liquide",
+   "y": 180
+  },
+  "contenu=fige,facing=south,metal=or": {
+   "model": "hystoria:block/table_coulee_fige_or",
+   "y": 180
+  },
+  "contenu=vide,facing=south,metal=fer": {
+   "model": "hystoria:block/table_coulee_vide",
+   "y": 180
+  },
+  "contenu=liquide,facing=south,metal=fer": {
+   "model": "hystoria:block/table_coulee_liquide",
+   "y": 180
+  },
+  "contenu=fige,facing=south,metal=fer": {
+   "model": "hystoria:block/table_coulee_fige_fer",
+   "y": 180
+  },
+  "contenu=vide,facing=west,metal=argent": {
+   "model": "hystoria:block/table_coulee_vide",
+   "y": 270
+  },
+  "contenu=liquide,facing=west,metal=argent": {
+   "model": "hystoria:block/table_coulee_liquide",
+   "y": 270
+  },
+  "contenu=fige,facing=west,metal=argent": {
+   "model": "hystoria:block/table_coulee_fige_argent",
+   "y": 270
+  },
+  "contenu=vide,facing=west,metal=mythril": {
+   "model": "hystoria:block/table_coulee_vide",
+   "y": 270
+  },
+  "contenu=liquide,facing=west,metal=mythril": {
+   "model": "hystoria:block/table_coulee_liquide",
+   "y": 270
+  },
+  "contenu=fige,facing=west,metal=mythril": {
+   "model": "hystoria:block/table_coulee_fige_mythril",
+   "y": 270
+  },
+  "contenu=vide,facing=west,metal=electrum": {
+   "model": "hystoria:block/table_coulee_vide",
+   "y": 270
+  },
+  "contenu=liquide,facing=west,metal=electrum": {
+   "model": "hystoria:block/table_coulee_liquide",
+   "y": 270
+  },
+  "contenu=fige,facing=west,metal=electrum": {
+   "model": "hystoria:block/table_coulee_fige_electrum",
+   "y": 270
+  },
+  "contenu=vide,facing=west,metal=acier_trempe": {
+   "model": "hystoria:block/table_coulee_vide",
+   "y": 270
+  },
+  "contenu=liquide,facing=west,metal=acier_trempe": {
+   "model": "hystoria:block/table_coulee_liquide",
+   "y": 270
+  },
+  "contenu=fige,facing=west,metal=acier_trempe": {
+   "model": "hystoria:block/table_coulee_fige_acier_trempe",
+   "y": 270
+  },
+  "contenu=vide,facing=west,metal=mythril_argent": {
+   "model": "hystoria:block/table_coulee_vide",
+   "y": 270
+  },
+  "contenu=liquide,facing=west,metal=mythril_argent": {
+   "model": "hystoria:block/table_coulee_liquide",
+   "y": 270
+  },
+  "contenu=fige,facing=west,metal=mythril_argent": {
+   "model": "hystoria:block/table_coulee_fige_mythril_argent",
+   "y": 270
+  },
+  "contenu=vide,facing=west,metal=or": {
+   "model": "hystoria:block/table_coulee_vide",
+   "y": 270
+  },
+  "contenu=liquide,facing=west,metal=or": {
+   "model": "hystoria:block/table_coulee_liquide",
+   "y": 270
+  },
+  "contenu=fige,facing=west,metal=or": {
+   "model": "hystoria:block/table_coulee_fige_or",
+   "y": 270
+  },
+  "contenu=vide,facing=west,metal=fer": {
+   "model": "hystoria:block/table_coulee_vide",
+   "y": 270
+  },
+  "contenu=liquide,facing=west,metal=fer": {
+   "model": "hystoria:block/table_coulee_liquide",
+   "y": 270
+  },
+  "contenu=fige,facing=west,metal=fer": {
+   "model": "hystoria:block/table_coulee_fige_fer",
+   "y": 270
+  }
+ }
+}

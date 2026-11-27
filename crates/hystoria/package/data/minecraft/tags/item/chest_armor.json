@@ -1,0 +1,10 @@
+{
+ "replace": false,
+ "values": [
+  "hystoria:plastron_argent",
+  "hystoria:plastron_electrum",
+  "hystoria:plastron_acier_trempe",
+  "hystoria:plastron_mythril",
+  "hystoria:plastron_mythril_argent"
+ ]
+}

@@ -1,0 +1,10 @@
+{
+ "replace": false,
+ "values": [
+  "hystoria:couteau_argent",
+  "hystoria:couteau_electrum",
+  "hystoria:couteau_mythril",
+  "hystoria:couteau_mythril_argent",
+  "hystoria:couteau_acier_trempe"
+ ]
+}
