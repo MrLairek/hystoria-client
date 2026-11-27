@@ -1,0 +1,84 @@
+{
+ "variants": {
+  "chaleur=0,facing=north": {
+   "model": "hystoria:block/fourneau_0",
+   "y": 0
+  },
+  "chaleur=0,facing=east": {
+   "model": "hystoria:block/fourneau_0",
+   "y": 90
+  },
+  "chaleur=0,facing=south": {
+   "model": "hystoria:block/fourneau_0",
+   "y": 180
+  },
+  "chaleur=0,facing=west": {
+   "model": "hystoria:block/fourneau_0",
+   "y": 270
+  },
+  "chaleur=1,facing=north": {
+   "model": "hystoria:block/fourneau_1",
+   "y": 0
+  },
+  "chaleur=1,facing=east": {
+   "model": "hystoria:block/fourneau_1",
+   "y": 90
+  },
+  "chaleur=1,facing=south": {
+   "model": "hystoria:block/fourneau_1",
+   "y": 180
+  },
+  "chaleur=1,facing=west": {
+   "model": "hystoria:block/fourneau_1",
+   "y": 270
+  },
+  "chaleur=2,facing=north": {
+   "model": "hystoria:block/fourneau_2",
+   "y": 0
+  },
+  "chaleur=2,facing=east": {
+   "model": "hystoria:block/fourneau_2",
+   "y": 90
+  },
+  "chaleur=2,facing=south": {
+   "model": "hystoria:block/fourneau_2",
+   "y": 180
+  },
+  "chaleur=2,facing=west": {
+   "model": "hystoria:block/fourneau_2",
+   "y": 270
+  },
+  "chaleur=3,facing=north": {
+   "model": "hystoria:block/fourneau_3",
+   "y": 0
+  },
+  "chaleur=3,facing=east": {
+   "model": "hystoria:block/fourneau_3",
+   "y": 90
+  },
+  "chaleur=3,facing=south": {
+   "model": "hystoria:block/fourneau_3",
+   "y": 180
+  },
+  "chaleur=3,facing=west": {
+   "model": "hystoria:block/fourneau_3",
+   "y": 270
+  },
+  "chaleur=4,facing=north": {
+   "model": "hystoria:block/fourneau_4",
+   "y": 0
+  },
+  "chaleur=4,facing=east": {
+   "model": "hystoria:block/fourneau_4",
+   "y": 90
+  },
+  "chaleur=4,facing=south": {
+   "model": "hystoria:block/fourneau_4",
+   "y": 180
+  },
+  "chaleur=4,facing=west": {
+   "model": "hystoria:block/fourneau_4",
+   "y": 270
+  }
+ }
+}

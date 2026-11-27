@@ -1,0 +1,19 @@
+{
+ "template": "minecraft:stone",
+ "properties": {
+  "hardness": 2.5,
+  "sounds": "minecraft:stone"
+ },
+ "shapes": {
+  "default": [
+   [
+    0.125,
+    0,
+    0.125,
+    0.875,
+    1,
+    0.875
+   ]
+  ]
+ }
+}

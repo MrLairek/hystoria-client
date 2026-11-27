@@ -1,0 +1,10 @@
+{
+ "replace": false,
+ "values": [
+  "hystoria:pioche_argent",
+  "hystoria:pioche_electrum",
+  "hystoria:pioche_acier_trempe",
+  "hystoria:pioche_mythril",
+  "hystoria:pioche_mythril_argent"
+ ]
+}
