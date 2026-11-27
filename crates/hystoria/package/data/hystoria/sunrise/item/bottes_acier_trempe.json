@@ -1,0 +1,30 @@
+{
+ "template": "minecraft:iron_boots",
+ "components": {
+  "minecraft:max_damage": 325,
+  "minecraft:repairable": {
+   "items": "hystoria:lingot_acier_trempe"
+  },
+  "minecraft:attribute_modifiers": [
+   {
+    "type": "minecraft:armor",
+    "id": "minecraft:armor.boots",
+    "amount": 2,
+    "operation": "add_value",
+    "slot": "feet"
+   },
+   {
+    "type": "minecraft:armor_toughness",
+    "id": "minecraft:armor.boots",
+    "amount": 1,
+    "operation": "add_value",
+    "slot": "feet"
+   }
+  ],
+  "minecraft:equippable": {
+   "slot": "feet",
+   "asset_id": "hystoria:acier_trempe",
+   "equip_sound": "minecraft:item.armor.equip_iron"
+  }
+ }
+}
