@@ -1,0 +1,17 @@
+id = "voice_chat"
+name = "Voice Chat"
+version = "1.0.3"
+description = "Unofficial Simple Voice Chat client for Sunrise – Minecraft proximity voice chat with positional audio, groups, push-to-talk, voice activation, and per-player volume controls. Native Rust mod."
+authors = ["JKearnsl"]
+license = "MIT"
+api = "0.2"
+side = "client"
+capabilities = ["registries"]
+homepage = "https://github.com/JKearnsl/voice-chat"
+issues = "https://github.com/JKearnsl/voice-chat/issues"
+
+[native]
+game = "26.3"
+sunrise = "0a875da91dbb0fdcb7ba8c42c11341aa229af51a"
+mixins = "e59da9094f0c2fdda6c627fe9eff22dec6a906f0"
+

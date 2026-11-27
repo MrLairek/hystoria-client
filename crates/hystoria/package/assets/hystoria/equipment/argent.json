@@ -1,0 +1,14 @@
+{
+ "layers": {
+  "humanoid": [
+   {
+    "texture": "hystoria:argent"
+   }
+  ],
+  "humanoid_leggings": [
+   {
+    "texture": "hystoria:argent"
+   }
+  ]
+ }
+}

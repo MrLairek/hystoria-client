@@ -1,0 +1,10 @@
+id = 'hystoria'
+name = 'Hystoria'
+version = '0.1.0'
+api = '0.2'
+side = 'both'
+capabilities = ['registries']
+[native]
+game = '26.3'
+sunrise = 'aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa'
+mixins = 'bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb'
