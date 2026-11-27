@@ -1,0 +1,30 @@
+{
+ "template": "minecraft:iron_leggings",
+ "components": {
+  "minecraft:max_damage": 150,
+  "minecraft:repairable": {
+   "items": "hystoria:lingot_electrum"
+  },
+  "minecraft:attribute_modifiers": [
+   {
+    "type": "minecraft:armor",
+    "id": "minecraft:armor.leggings",
+    "amount": 4,
+    "operation": "add_value",
+    "slot": "legs"
+   },
+   {
+    "type": "minecraft:armor_toughness",
+    "id": "minecraft:armor.leggings",
+    "amount": 0,
+    "operation": "add_value",
+    "slot": "legs"
+   }
+  ],
+  "minecraft:equippable": {
+   "slot": "legs",
+   "asset_id": "hystoria:electrum",
+   "equip_sound": "minecraft:item.armor.equip_gold"
+  }
+ }
+}

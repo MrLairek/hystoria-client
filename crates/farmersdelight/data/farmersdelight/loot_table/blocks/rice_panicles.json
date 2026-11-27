@@ -1,0 +1,54 @@
+{
+  "modifier": [
+    {
+      "type": "minecraft:explosion_decay"
+    }
+  ],
+  "pools": [
+    {
+      "entries": [
+        {
+          "children": [
+            {
+              "condition": {
+                "terms": [
+                  {
+                    "type": "minecraft:match_block",
+                    "blocks": "farmersdelight:rice_panicles",
+                    "state": {
+                      "age": "3"
+                    }
+                  },
+                  {
+                    "predicate": {
+                      "tag": "farmersdelight:tools/knives"
+                    },
+                    "type": "minecraft:match_tool"
+                  }
+                ],
+                "type": "minecraft:all_of"
+              },
+              "name": "farmersdelight:rice",
+              "type": "minecraft:item"
+            },
+            {
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "farmersdelight:rice_panicles",
+                "state": {
+                  "age": "3"
+                }
+              },
+              "name": "farmersdelight:rice_panicle",
+              "type": "minecraft:item"
+            }
+          ],
+          "type": "minecraft:alternatives"
+        }
+      ],
+      "name": "pool1",
+      "rolls": 1.0
+    }
+  ],
+  "type": "minecraft:block"
+}

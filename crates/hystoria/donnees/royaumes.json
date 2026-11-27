@@ -1,0 +1,39 @@
+{
+  "rangs": [
+    "Sujet",
+    "Écuyer",
+    "Chevalier",
+    "Seigneur"
+  ],
+  "royaumes": [
+    {
+      "id": "valombre",
+      "nom": "Valombre",
+      "maison": "Maison du Dragon-Cendre",
+      "devise": "De la cendre naît la couronne.",
+      "couleur": "#B23A22"
+    },
+    {
+      "id": "sylvanor",
+      "nom": "Sylvanor",
+      "maison": "Cour des Chênes-Anciens",
+      "devise": "Les racines se souviennent.",
+      "couleur": "#2F7A3A"
+    },
+    {
+      "id": "hautgivre",
+      "nom": "Hautgivre",
+      "maison": "Clans des Pics de Givre",
+      "devise": "Le froid forge les braves.",
+      "couleur": "#2C7A8C"
+    },
+    {
+      "id": "ombrelune",
+      "nom": "Ombrelune",
+      "maison": "Ordre de la Lune Voilée",
+      "devise": "Ce qui est caché gouverne.",
+      "couleur": "#5E4AA8"
+    }
+  ],
+  "membres_max_clan": 10
+}

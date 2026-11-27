@@ -1,0 +1,34 @@
+{
+ "variants": {
+  "allume=true,facing=north": {
+   "model": "hystoria:block/foyer_allume",
+   "y": 180
+  },
+  "allume=false,facing=north": {
+   "model": "hystoria:block/foyer_eteint",
+   "y": 180
+  },
+  "allume=true,facing=east": {
+   "model": "hystoria:block/foyer_allume",
+   "y": 270
+  },
+  "allume=false,facing=east": {
+   "model": "hystoria:block/foyer_eteint",
+   "y": 270
+  },
+  "allume=true,facing=south": {
+   "model": "hystoria:block/foyer_allume"
+  },
+  "allume=false,facing=south": {
+   "model": "hystoria:block/foyer_eteint"
+  },
+  "allume=true,facing=west": {
+   "model": "hystoria:block/foyer_allume",
+   "y": 90
+  },
+  "allume=false,facing=west": {
+   "model": "hystoria:block/foyer_eteint",
+   "y": 90
+  }
+ }
+}
