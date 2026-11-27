@@ -1,0 +1,37 @@
+{
+ "template": "minecraft:iron_helmet",
+ "components": {
+  "minecraft:max_damage": 407,
+  "minecraft:repairable": {
+   "items": "hystoria:lingot_mythril_argent"
+  },
+  "minecraft:attribute_modifiers": [
+   {
+    "type": "minecraft:armor",
+    "id": "minecraft:armor.helmet",
+    "amount": 3,
+    "operation": "add_value",
+    "slot": "head"
+   },
+   {
+    "type": "minecraft:armor_toughness",
+    "id": "minecraft:armor.helmet",
+    "amount": 3,
+    "operation": "add_value",
+    "slot": "head"
+   },
+   {
+    "type": "minecraft:knockback_resistance",
+    "id": "minecraft:armor.helmet",
+    "amount": 0.1,
+    "operation": "add_value",
+    "slot": "head"
+   }
+  ],
+  "minecraft:equippable": {
+   "slot": "head",
+   "asset_id": "hystoria:mythril_argent",
+   "equip_sound": "minecraft:item.armor.equip_netherite"
+  }
+ }
+}

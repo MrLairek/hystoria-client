@@ -1,0 +1,22 @@
+{
+  "pools": [
+    {
+      "condition": {
+        "type": "minecraft:match_block",
+        "blocks": "farmersdelight:stuffed_pumpkin_block",
+        "state": {
+          "servings": "4"
+        }
+      },
+      "entries": [
+        {
+          "name": "farmersdelight:stuffed_pumpkin_block",
+          "type": "minecraft:item"
+        }
+      ],
+      "name": "pool1",
+      "rolls": 1
+    }
+  ],
+  "type": "minecraft:block"
+}
