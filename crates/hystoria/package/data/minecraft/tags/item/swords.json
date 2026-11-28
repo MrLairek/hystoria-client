@@ -1,0 +1,10 @@
+{
+ "replace": false,
+ "values": [
+  "hystoria:epee_argent",
+  "hystoria:epee_electrum",
+  "hystoria:epee_acier_trempe",
+  "hystoria:epee_mythril",
+  "hystoria:epee_mythril_argent"
+ ]
+}

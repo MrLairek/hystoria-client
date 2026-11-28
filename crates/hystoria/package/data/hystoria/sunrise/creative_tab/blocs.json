@@ -1,0 +1,24 @@
+{
+ "title": "itemGroup.hystoria.blocs",
+ "icon": "hystoria:minerai_mythril",
+ "items": [
+  "hystoria:minerai_argent",
+  "hystoria:minerai_argent_deepslate",
+  "hystoria:minerai_ambre",
+  "hystoria:minerai_ambre_deepslate",
+  "hystoria:minerai_malachite",
+  "hystoria:minerai_malachite_deepslate",
+  "hystoria:minerai_mythril",
+  "hystoria:minerai_mythril_deepslate",
+  "hystoria:fourneau",
+  "hystoria:cheminee",
+  "hystoria:soufflet",
+  "hystoria:table_coulee",
+  "hystoria:haute_forge",
+  "hystoria:enclume",
+  "hystoria:bac_trempe",
+  "hystoria:pince",
+  "hystoria:marteau_forgeron",
+  "hystoria:buche"
+ ]
+}

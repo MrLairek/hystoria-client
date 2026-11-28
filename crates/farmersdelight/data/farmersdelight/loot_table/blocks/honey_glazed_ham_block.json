@@ -1,0 +1,62 @@
+{
+  "pools": [
+    {
+      "condition": {
+        "type": "minecraft:match_block",
+        "blocks": "farmersdelight:honey_glazed_ham_block",
+        "state": {
+          "servings": "4"
+        }
+      },
+      "entries": [
+        {
+          "name": "farmersdelight:honey_glazed_ham_block",
+          "type": "minecraft:item"
+        }
+      ],
+      "name": "pool1",
+      "rolls": 1
+    },
+    {
+      "condition": {
+        "term": {
+          "type": "minecraft:match_block",
+          "blocks": "farmersdelight:honey_glazed_ham_block",
+          "state": {
+            "servings": "4"
+          }
+        },
+        "type": "minecraft:inverted"
+      },
+      "entries": [
+        {
+          "name": "minecraft:bowl",
+          "type": "minecraft:item"
+        }
+      ],
+      "name": "pool2",
+      "rolls": 1
+    },
+    {
+      "condition": {
+        "term": {
+          "type": "minecraft:match_block",
+          "blocks": "farmersdelight:honey_glazed_ham_block",
+          "state": {
+            "servings": "4"
+          }
+        },
+        "type": "minecraft:inverted"
+      },
+      "entries": [
+        {
+          "name": "minecraft:bone",
+          "type": "minecraft:item"
+        }
+      ],
+      "name": "pool3",
+      "rolls": 1
+    }
+  ],
+  "type": "minecraft:block"
+}

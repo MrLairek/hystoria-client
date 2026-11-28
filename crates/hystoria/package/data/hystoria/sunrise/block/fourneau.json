@@ -1,0 +1,40 @@
+{
+ "template": "minecraft:stone",
+ "properties": {
+  "hardness": 3.5,
+  "sounds": "minecraft:stone"
+ },
+ "state_properties": {
+  "facing": {
+   "type": "enum",
+   "values": [
+    "north",
+    "south",
+    "east",
+    "west"
+   ]
+  },
+  "chaleur": {
+   "type": "enum",
+   "values": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  }
+ },
+ "state_light": {
+  "properties": [
+   "chaleur"
+  ],
+  "values": {
+   "1": 7,
+   "2": 10,
+   "3": 13,
+   "4": 15
+  },
+  "default": 0
+ }
+}
