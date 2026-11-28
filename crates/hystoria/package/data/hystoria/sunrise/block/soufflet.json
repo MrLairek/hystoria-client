@@ -1,0 +1,33 @@
+{
+ "template": "minecraft:glass",
+ "properties": {
+  "hardness": 1.5,
+  "sounds": "minecraft:oak_planks"
+ },
+ "state_properties": {
+  "facing": {
+   "type": "enum",
+   "values": [
+    "north",
+    "south",
+    "east",
+    "west"
+   ]
+  },
+  "souffle": {
+   "type": "boolean"
+  }
+ },
+ "shapes": {
+  "default": [
+   [
+    0,
+    0,
+    0,
+    1,
+    0.7,
+    1
+   ]
+  ]
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "template": "minecraft:stone",
+ "properties": {
+  "hardness": 2.5,
+  "sounds": "minecraft:stone"
+ },
+ "state_properties": {
+  "facing": {
+   "type": "enum",
+   "values": [
+    "north",
+    "south",
+    "east",
+    "west"
+   ]
+  },
+  "contenu": {
+   "type": "enum",
+   "values": [
+    "vide",
+    "liquide",
+    "fige"
+   ]
+  },
+  "metal": {
+   "type": "enum",
+   "values": [
+    "argent",
+    "mythril",
+    "electrum",
+    "acier_trempe",
+    "mythril_argent",
+    "or",
+    "fer"
+   ]
+  }
+ },
+ "state_light": {
+  "properties": [
+   "contenu"
+  ],
+  "values": {
+   "liquide": 12
+  },
+  "default": 0
+ },
+ "shapes": {
+  "default": [
+   [
+    0,
+    0,
+    0,
+    1,
+    0.3125,
+    1
+   ]
+  ]
+ }
+}

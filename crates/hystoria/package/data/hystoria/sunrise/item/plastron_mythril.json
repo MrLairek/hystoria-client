@@ -1,0 +1,30 @@
+{
+ "template": "minecraft:iron_chestplate",
+ "components": {
+  "minecraft:max_damage": 528,
+  "minecraft:repairable": {
+   "items": "hystoria:lingot_mythril"
+  },
+  "minecraft:attribute_modifiers": [
+   {
+    "type": "minecraft:armor",
+    "id": "minecraft:armor.chestplate",
+    "amount": 8,
+    "operation": "add_value",
+    "slot": "chest"
+   },
+   {
+    "type": "minecraft:armor_toughness",
+    "id": "minecraft:armor.chestplate",
+    "amount": 2,
+    "operation": "add_value",
+    "slot": "chest"
+   }
+  ],
+  "minecraft:equippable": {
+   "slot": "chest",
+   "asset_id": "hystoria:mythril",
+   "equip_sound": "minecraft:item.armor.equip_diamond"
+  }
+ }
+}

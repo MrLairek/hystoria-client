@@ -1,0 +1,125 @@
+{
+  "modifier": [
+    {
+      "type": "minecraft:explosion_decay"
+    }
+  ],
+  "pools": [
+    {
+      "entries": [
+        {
+          "children": [
+            {
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "farmersdelight:brown_mushroom_colony",
+                "state": {
+                  "age": "0"
+                }
+              },
+              "modifier": [
+                {
+                  "count": 2,
+                  "type": "minecraft:set_count"
+                }
+              ],
+              "name": "minecraft:brown_mushroom",
+              "type": "minecraft:item"
+            },
+            {
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "farmersdelight:brown_mushroom_colony",
+                "state": {
+                  "age": "1"
+                }
+              },
+              "modifier": [
+                {
+                  "count": 3,
+                  "type": "minecraft:set_count"
+                }
+              ],
+              "name": "minecraft:brown_mushroom",
+              "type": "minecraft:item"
+            },
+            {
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "farmersdelight:brown_mushroom_colony",
+                "state": {
+                  "age": "2"
+                }
+              },
+              "modifier": [
+                {
+                  "count": 4,
+                  "type": "minecraft:set_count"
+                }
+              ],
+              "name": "minecraft:brown_mushroom",
+              "type": "minecraft:item"
+            },
+            {
+              "condition": {
+                "terms": [
+                  {
+                    "type": "minecraft:match_block",
+                    "blocks": "farmersdelight:brown_mushroom_colony",
+                    "state": {
+                      "age": "3"
+                    }
+                  },
+                  {
+                    "term": {
+                      "predicate": {
+                        "tag": "c:shears"
+                      },
+                      "type": "minecraft:match_tool"
+                    },
+                    "type": "minecraft:inverted"
+                  }
+                ],
+                "type": "minecraft:all_of"
+              },
+              "modifier": [
+                {
+                  "count": 5,
+                  "type": "minecraft:set_count"
+                }
+              ],
+              "name": "minecraft:brown_mushroom",
+              "type": "minecraft:item"
+            },
+            {
+              "condition": {
+                "terms": [
+                  {
+                    "type": "minecraft:match_block",
+                    "blocks": "farmersdelight:brown_mushroom_colony",
+                    "state": {
+                      "age": "3"
+                    }
+                  },
+                  {
+                    "predicate": {
+                      "tag": "c:shears"
+                    },
+                    "type": "minecraft:match_tool"
+                  }
+                ],
+                "type": "minecraft:all_of"
+              },
+              "name": "farmersdelight:brown_mushroom_colony",
+              "type": "minecraft:item"
+            }
+          ],
+          "type": "minecraft:alternatives"
+        }
+      ],
+      "name": "pool1",
+      "rolls": 1.0
+    }
+  ],
+  "type": "minecraft:block"
+}

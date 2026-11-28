@@ -1,0 +1,14 @@
+{
+ "layers": {
+  "humanoid": [
+   {
+    "texture": "hystoria:acier_trempe"
+   }
+  ],
+  "humanoid_leggings": [
+   {
+    "texture": "hystoria:acier_trempe"
+   }
+  ]
+ }
+}
