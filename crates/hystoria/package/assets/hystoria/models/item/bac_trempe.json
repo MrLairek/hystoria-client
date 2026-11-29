@@ -1,0 +1,306 @@
+{
+ "textures": {
+  "planche": "minecraft:block/spruce_planks",
+  "fer": "minecraft:block/anvil",
+  "particle": "minecraft:block/spruce_planks"
+ },
+ "elements": [
+  {
+   "from": [
+    0.0,
+    0.0,
+    4.5
+   ],
+   "to": [
+    16.0,
+    1.0,
+    11.5
+   ],
+   "faces": {
+    "north": {
+     "texture": "#planche"
+    },
+    "south": {
+     "texture": "#planche"
+    },
+    "east": {
+     "texture": "#planche"
+    },
+    "west": {
+     "texture": "#planche"
+    },
+    "up": {
+     "texture": "#planche"
+    },
+    "down": {
+     "texture": "#planche"
+    }
+   }
+  },
+  {
+   "from": [
+    0.0,
+    1.0,
+    4.5
+   ],
+   "to": [
+    16.0,
+    4.5,
+    5.25
+   ],
+   "faces": {
+    "north": {
+     "texture": "#planche"
+    },
+    "south": {
+     "texture": "#planche"
+    },
+    "east": {
+     "texture": "#planche"
+    },
+    "west": {
+     "texture": "#planche"
+    },
+    "up": {
+     "texture": "#planche"
+    },
+    "down": {
+     "texture": "#planche"
+    }
+   }
+  },
+  {
+   "from": [
+    0.0,
+    1.0,
+    10.75
+   ],
+   "to": [
+    16.0,
+    4.5,
+    11.5
+   ],
+   "faces": {
+    "north": {
+     "texture": "#planche"
+    },
+    "south": {
+     "texture": "#planche"
+    },
+    "east": {
+     "texture": "#planche"
+    },
+    "west": {
+     "texture": "#planche"
+    },
+    "up": {
+     "texture": "#planche"
+    },
+    "down": {
+     "texture": "#planche"
+    }
+   }
+  },
+  {
+   "from": [
+    0.0,
+    1.0,
+    5.25
+   ],
+   "to": [
+    0.75,
+    4.5,
+    10.75
+   ],
+   "faces": {
+    "north": {
+     "texture": "#planche"
+    },
+    "south": {
+     "texture": "#planche"
+    },
+    "east": {
+     "texture": "#planche"
+    },
+    "west": {
+     "texture": "#planche"
+    },
+    "up": {
+     "texture": "#planche"
+    },
+    "down": {
+     "texture": "#planche"
+    }
+   }
+  },
+  {
+   "from": [
+    15.25,
+    1.0,
+    5.25
+   ],
+   "to": [
+    16.0,
+    4.5,
+    10.75
+   ],
+   "faces": {
+    "north": {
+     "texture": "#planche"
+    },
+    "south": {
+     "texture": "#planche"
+    },
+    "east": {
+     "texture": "#planche"
+    },
+    "west": {
+     "texture": "#planche"
+    },
+    "up": {
+     "texture": "#planche"
+    },
+    "down": {
+     "texture": "#planche"
+    }
+   }
+  },
+  {
+   "from": [
+    -0.025000000000000355,
+    2.5,
+    4.475
+   ],
+   "to": [
+    16.0,
+    3.0,
+    11.525
+   ],
+   "faces": {
+    "north": {
+     "texture": "#fer"
+    },
+    "south": {
+     "texture": "#fer"
+    },
+    "east": {
+     "texture": "#fer"
+    },
+    "west": {
+     "texture": "#fer"
+    }
+   }
+  }
+ ],
+ "display": {
+  "gui": {
+   "rotation": [
+    30,
+    225,
+    0
+   ],
+   "translation": [
+    0,
+    2,
+    0
+   ],
+   "scale": [
+    0.9,
+    0.9,
+    0.9
+   ]
+  },
+  "ground": {
+   "translation": [
+    0,
+    3,
+    0
+   ],
+   "scale": [
+    0.5,
+    0.5,
+    0.5
+   ]
+  },
+  "fixed": {
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": [
+    0.9,
+    0.9,
+    0.9
+   ]
+  },
+  "thirdperson_righthand": {
+   "rotation": [
+    75,
+    45,
+    0
+   ],
+   "translation": [
+    0,
+    2.5,
+    0
+   ],
+   "scale": [
+    0.6,
+    0.6,
+    0.6
+   ]
+  },
+  "thirdperson_lefthand": {
+   "rotation": [
+    75,
+    45,
+    0
+   ],
+   "translation": [
+    0,
+    2.5,
+    0
+   ],
+   "scale": [
+    0.6,
+    0.6,
+    0.6
+   ]
+  },
+  "firstperson_righthand": {
+   "rotation": [
+    0,
+    45,
+    0
+   ],
+   "translation": [
+    0,
+    2,
+    0
+   ],
+   "scale": [
+    0.6,
+    0.6,
+    0.6
+   ]
+  },
+  "firstperson_lefthand": {
+   "rotation": [
+    0,
+    225,
+    0
+   ],
+   "translation": [
+    0,
+    2,
+    0
+   ],
+   "scale": [
+    0.6,
+    0.6,
+    0.6
+   ]
+  }
+ }
+}

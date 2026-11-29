@@ -1,0 +1,44 @@
+{
+ "template": "minecraft:stone",
+ "properties": {
+  "hardness": 3.5,
+  "sounds": "minecraft:stone"
+ },
+ "state_properties": {
+  "facing": {
+   "type": "enum",
+   "values": [
+    "north",
+    "south",
+    "east",
+    "west"
+   ]
+  },
+  "buches": {
+   "type": "enum",
+   "values": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  "allume": {
+   "type": "boolean"
+  }
+ },
+ "default_state": {
+  "facing": "north",
+  "buches": "0",
+  "allume": "false"
+ },
+ "state_light": {
+  "properties": [
+   "allume"
+  ],
+  "values": {
+   "true": 15
+  },
+  "default": 0
+ }
+}

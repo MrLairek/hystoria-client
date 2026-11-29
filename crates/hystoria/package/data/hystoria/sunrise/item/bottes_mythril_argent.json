@@ -1,0 +1,37 @@
+{
+ "template": "minecraft:iron_boots",
+ "components": {
+  "minecraft:max_damage": 481,
+  "minecraft:repairable": {
+   "items": "hystoria:lingot_mythril_argent"
+  },
+  "minecraft:attribute_modifiers": [
+   {
+    "type": "minecraft:armor",
+    "id": "minecraft:armor.boots",
+    "amount": 3,
+    "operation": "add_value",
+    "slot": "feet"
+   },
+   {
+    "type": "minecraft:armor_toughness",
+    "id": "minecraft:armor.boots",
+    "amount": 3,
+    "operation": "add_value",
+    "slot": "feet"
+   },
+   {
+    "type": "minecraft:knockback_resistance",
+    "id": "minecraft:armor.boots",
+    "amount": 0.1,
+    "operation": "add_value",
+    "slot": "feet"
+   }
+  ],
+  "minecraft:equippable": {
+   "slot": "feet",
+   "asset_id": "hystoria:mythril_argent",
+   "equip_sound": "minecraft:item.armor.equip_netherite"
+  }
+ }
+}

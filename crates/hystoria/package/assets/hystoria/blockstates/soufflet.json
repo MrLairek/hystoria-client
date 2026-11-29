@@ -1,0 +1,36 @@
+{
+ "variants": {
+  "facing=north,souffle=false": {
+   "model": "hystoria:block/soufflet_repos",
+   "y": 0
+  },
+  "facing=north,souffle=true": {
+   "model": "hystoria:block/soufflet_souffle",
+   "y": 0
+  },
+  "facing=east,souffle=false": {
+   "model": "hystoria:block/soufflet_repos",
+   "y": 90
+  },
+  "facing=east,souffle=true": {
+   "model": "hystoria:block/soufflet_souffle",
+   "y": 90
+  },
+  "facing=south,souffle=false": {
+   "model": "hystoria:block/soufflet_repos",
+   "y": 180
+  },
+  "facing=south,souffle=true": {
+   "model": "hystoria:block/soufflet_souffle",
+   "y": 180
+  },
+  "facing=west,souffle=false": {
+   "model": "hystoria:block/soufflet_repos",
+   "y": 270
+  },
+  "facing=west,souffle=true": {
+   "model": "hystoria:block/soufflet_souffle",
+   "y": 270
+  }
+ }
+}

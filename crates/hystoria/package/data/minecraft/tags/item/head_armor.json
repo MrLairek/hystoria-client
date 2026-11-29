@@ -1,0 +1,10 @@
+{
+ "replace": false,
+ "values": [
+  "hystoria:casque_argent",
+  "hystoria:casque_electrum",
+  "hystoria:casque_acier_trempe",
+  "hystoria:casque_mythril",
+  "hystoria:casque_mythril_argent"
+ ]
+}

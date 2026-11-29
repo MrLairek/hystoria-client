@@ -1,0 +1,30 @@
+{
+ "template": "minecraft:iron_chestplate",
+ "components": {
+  "minecraft:max_damage": 272,
+  "minecraft:repairable": {
+   "items": "hystoria:lingot_argent"
+  },
+  "minecraft:attribute_modifiers": [
+   {
+    "type": "minecraft:armor",
+    "id": "minecraft:armor.chestplate",
+    "amount": 6,
+    "operation": "add_value",
+    "slot": "chest"
+   },
+   {
+    "type": "minecraft:armor_toughness",
+    "id": "minecraft:armor.chestplate",
+    "amount": 0,
+    "operation": "add_value",
+    "slot": "chest"
+   }
+  ],
+  "minecraft:equippable": {
+   "slot": "chest",
+   "asset_id": "hystoria:argent",
+   "equip_sound": "minecraft:item.armor.equip_iron"
+  }
+ }
+}
