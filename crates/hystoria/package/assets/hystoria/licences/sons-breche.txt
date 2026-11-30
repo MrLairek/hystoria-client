@@ -1,0 +1,2 @@
+sounds/breche/eclair1.ogg : "Thunder" par BlenderTimer (Pixabay, n° 245174), licence de contenu Pixabay.
+sounds/breche/eclair2.ogg : "Weather Lightning 2" par PatrickSilvey (Pixabay, n° 464187), licence de contenu Pixabay.
