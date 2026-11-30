@@ -1,0 +1,31 @@
+[package]
+name = "hystoria"
+version = "0.1.0"
+edition.workspace = true
+license.workspace = true
+publish = false
+
+[dependencies]
+sunrise-client = { path = "../sunrise-client" }
+sunrise-core = { path = "../sunrise-core" }
+sunrise-mod-api = { path = "../sunrise-mod-api" }
+sunrise-mod-host = { path = "../sunrise-mod-host" }
+sunrise-mod-render = { path = "../sunrise-mod-render" }
+glam = "0.30"
+voice_chat = { path = "../voice_chat" }
+mod-farmersdelight = { path = "../farmersdelight" }
+aes-gcm = "0.10"
+log = "0.4"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+ureq = { version = "2", default-features = false, features = ["tls", "json"] }
+
+[features]
+default = []
+serveur = []
+
+[build-dependencies]
+winresource = "0.1"
+
+[lints]
+workspace = true

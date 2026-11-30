@@ -1,0 +1,124 @@
+{
+ "variants": {
+  "allume=false,buches=0,facing=north": {
+   "model": "hystoria:block/haute_forge_0",
+   "y": 90
+  },
+  "allume=true,buches=0,facing=north": {
+   "model": "hystoria:block/haute_forge_feu",
+   "y": 90
+  },
+  "allume=false,buches=1,facing=north": {
+   "model": "hystoria:block/haute_forge_1",
+   "y": 90
+  },
+  "allume=true,buches=1,facing=north": {
+   "model": "hystoria:block/haute_forge_feu",
+   "y": 90
+  },
+  "allume=false,buches=2,facing=north": {
+   "model": "hystoria:block/haute_forge_2",
+   "y": 90
+  },
+  "allume=true,buches=2,facing=north": {
+   "model": "hystoria:block/haute_forge_feu",
+   "y": 90
+  },
+  "allume=false,buches=3,facing=north": {
+   "model": "hystoria:block/haute_forge_3",
+   "y": 90
+  },
+  "allume=true,buches=3,facing=north": {
+   "model": "hystoria:block/haute_forge_feu",
+   "y": 90
+  },
+  "allume=false,buches=0,facing=south": {
+   "model": "hystoria:block/haute_forge_0",
+   "y": 270
+  },
+  "allume=true,buches=0,facing=south": {
+   "model": "hystoria:block/haute_forge_feu",
+   "y": 270
+  },
+  "allume=false,buches=1,facing=south": {
+   "model": "hystoria:block/haute_forge_1",
+   "y": 270
+  },
+  "allume=true,buches=1,facing=south": {
+   "model": "hystoria:block/haute_forge_feu",
+   "y": 270
+  },
+  "allume=false,buches=2,facing=south": {
+   "model": "hystoria:block/haute_forge_2",
+   "y": 270
+  },
+  "allume=true,buches=2,facing=south": {
+   "model": "hystoria:block/haute_forge_feu",
+   "y": 270
+  },
+  "allume=false,buches=3,facing=south": {
+   "model": "hystoria:block/haute_forge_3",
+   "y": 270
+  },
+  "allume=true,buches=3,facing=south": {
+   "model": "hystoria:block/haute_forge_feu",
+   "y": 270
+  },
+  "allume=false,buches=0,facing=east": {
+   "model": "hystoria:block/haute_forge_0",
+   "y": 180
+  },
+  "allume=true,buches=0,facing=east": {
+   "model": "hystoria:block/haute_forge_feu",
+   "y": 180
+  },
+  "allume=false,buches=1,facing=east": {
+   "model": "hystoria:block/haute_forge_1",
+   "y": 180
+  },
+  "allume=true,buches=1,facing=east": {
+   "model": "hystoria:block/haute_forge_feu",
+   "y": 180
+  },
+  "allume=false,buches=2,facing=east": {
+   "model": "hystoria:block/haute_forge_2",
+   "y": 180
+  },
+  "allume=true,buches=2,facing=east": {
+   "model": "hystoria:block/haute_forge_feu",
+   "y": 180
+  },
+  "allume=false,buches=3,facing=east": {
+   "model": "hystoria:block/haute_forge_3",
+   "y": 180
+  },
+  "allume=true,buches=3,facing=east": {
+   "model": "hystoria:block/haute_forge_feu",
+   "y": 180
+  },
+  "allume=false,buches=0,facing=west": {
+   "model": "hystoria:block/haute_forge_0"
+  },
+  "allume=true,buches=0,facing=west": {
+   "model": "hystoria:block/haute_forge_feu"
+  },
+  "allume=false,buches=1,facing=west": {
+   "model": "hystoria:block/haute_forge_1"
+  },
+  "allume=true,buches=1,facing=west": {
+   "model": "hystoria:block/haute_forge_feu"
+  },
+  "allume=false,buches=2,facing=west": {
+   "model": "hystoria:block/haute_forge_2"
+  },
+  "allume=true,buches=2,facing=west": {
+   "model": "hystoria:block/haute_forge_feu"
+  },
+  "allume=false,buches=3,facing=west": {
+   "model": "hystoria:block/haute_forge_3"
+  },
+  "allume=true,buches=3,facing=west": {
+   "model": "hystoria:block/haute_forge_feu"
+  }
+ }
+}

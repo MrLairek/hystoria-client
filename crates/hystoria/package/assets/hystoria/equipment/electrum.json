@@ -1,0 +1,14 @@
+{
+ "layers": {
+  "humanoid": [
+   {
+    "texture": "hystoria:electrum"
+   }
+  ],
+  "humanoid_leggings": [
+   {
+    "texture": "hystoria:electrum"
+   }
+  ]
+ }
+}
