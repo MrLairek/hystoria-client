@@ -1,0 +1,10 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "minecraft:swamp"
+  ],
+  "features": [
+    "hystoria:lieu_sanctuaire_lunaire"
+  ],
+  "step": "surface_structures"
+}

@@ -1,0 +1,12 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "minecraft:eroded_badlands"
+  ],
+  "features": [
+    "hystoria:cendre_basalte",
+    "hystoria:cendre_noire",
+    "hystoria:cendre_coulees"
+  ],
+  "step": "vegetal_decoration"
+}

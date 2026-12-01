@@ -1,0 +1,11 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "hystoria:collines_verdoyantes"
+  ],
+  "features": [
+    "hystoria:collines_vergers",
+    "hystoria:collines_potagers"
+  ],
+  "step": "vegetal_decoration"
+}

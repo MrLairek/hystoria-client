@@ -1,0 +1,81 @@
+{
+ "template": "minecraft:barrier",
+ "properties": {
+  "hardness": 3.0,
+  "sounds": "minecraft:stone",
+  "occludes": false
+ },
+ "item": false,
+ "state_properties": {
+  "dx": {
+   "type": "enum",
+   "values": [
+    "m2",
+    "m1",
+    "z",
+    "p1",
+    "p2"
+   ]
+  },
+  "dy": {
+   "type": "enum",
+   "values": [
+    "m2",
+    "m1",
+    "z",
+    "p1",
+    "p2"
+   ]
+  },
+  "dz": {
+   "type": "enum",
+   "values": [
+    "m2",
+    "m1",
+    "z",
+    "p1",
+    "p2"
+   ]
+  },
+  "piece": {
+   "type": "enum",
+   "values": [
+    "plein",
+    "bac"
+   ]
+  }
+ },
+ "default_state": {
+  "dx": "m2",
+  "dy": "m2",
+  "dz": "m2",
+  "piece": "plein"
+ },
+ "shapes": {
+  "properties": [
+   "piece"
+  ],
+  "values": {
+   "bac": [
+    [
+     0,
+     0,
+     0,
+     1,
+     0.5625,
+     1
+    ]
+   ]
+  },
+  "default": [
+   [
+    0,
+    0,
+    0,
+    1,
+    1,
+    1
+   ]
+  ]
+ }
+}

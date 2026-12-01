@@ -1,0 +1,14 @@
+{
+ "layers": {
+  "humanoid": [
+   {
+    "texture": "hystoria:mythril"
+   }
+  ],
+  "humanoid_leggings": [
+   {
+    "texture": "hystoria:mythril"
+   }
+  ]
+ }
+}

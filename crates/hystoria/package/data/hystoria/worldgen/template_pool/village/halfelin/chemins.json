@@ -1,0 +1,59 @@
+{
+  "fallback": "hystoria:village/halfelin/fin_chemins",
+  "elements": [
+    {
+      "weight": 2,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "hystoria:village/halfelin/chemins/chemin_charette",
+        "projection": "terrain_matching",
+        "processors": "hystoria:village/chemin"
+      }
+    },
+    {
+      "weight": 24,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "hystoria:village/halfelin/chemins/chemin_droit",
+        "projection": "terrain_matching",
+        "processors": "hystoria:village/chemin"
+      }
+    },
+    {
+      "weight": 3,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "hystoria:village/halfelin/chemins/croisement",
+        "projection": "terrain_matching",
+        "processors": "hystoria:village/chemin"
+      }
+    },
+    {
+      "weight": 3,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "hystoria:village/halfelin/chemins/te",
+        "projection": "terrain_matching",
+        "processors": "hystoria:village/chemin"
+      }
+    },
+    {
+      "weight": 3,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "hystoria:village/halfelin/chemins/virage_droite",
+        "projection": "terrain_matching",
+        "processors": "hystoria:village/chemin"
+      }
+    },
+    {
+      "weight": 3,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "hystoria:village/halfelin/chemins/virage_gauche",
+        "projection": "terrain_matching",
+        "processors": "hystoria:village/chemin"
+      }
+    }
+  ]
+}

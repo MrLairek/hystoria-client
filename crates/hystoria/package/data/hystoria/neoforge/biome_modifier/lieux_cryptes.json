@@ -1,0 +1,13 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "hystoria:bocage",
+    "hystoria:collines_verdoyantes",
+    "minecraft:windswept_gravelly_hills",
+    "minecraft:windswept_hills"
+  ],
+  "features": [
+    "hystoria:lieu_crypte"
+  ],
+  "step": "surface_structures"
+}

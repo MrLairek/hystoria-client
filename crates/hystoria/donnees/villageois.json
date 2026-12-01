@@ -1,0 +1,22 @@
+{
+  "humain": {
+    "hommes": ["Aldric", "Bertrand", "Gautier", "Hugues", "Jehan", "Lambert", "Mathieu", "Renaud", "Thibault", "Guillaume", "Enguerrand", "Baudouin", "Arnaud", "Clément"],
+    "femmes": ["Aliénor", "Béatrice", "Blanche", "Clémence", "Ermengarde", "Isabeau", "Jeanne", "Mahaut", "Marguerite", "Perrine", "Sibylle", "Yolande", "Agnès", "Héloïse"],
+    "noms": ["Dubois", "Lefèvre", "Marchand", "Fournier", "Charpentier", "Bouvier", "Meunier", "Tisserand", "Delaporte", "Vasseur", "Morel", "Garnier"]
+  },
+  "elfe": {
+    "hommes": ["Aelthir", "Caelion", "Elrandil", "Faelor", "Galathil", "Ilvarin", "Lorindel", "Saelith", "Thalion", "Vaeris", "Erethor", "Nimrael"],
+    "femmes": ["Aelwen", "Celebriel", "Elanor", "Faeliss", "Galadwen", "Ilyria", "Lithiel", "Mirwen", "Nyssara", "Sylvaine", "Tauriel", "Yavanna"],
+    "noms": ["de la Sylve", "Feuillargent", "Chantelune", "Brisevent", "Rosée-d'Aube", "Ombrefeuille", "Clairsource", "Hautbois"]
+  },
+  "demi_orc": {
+    "hommes": ["Grokh", "Durgash", "Mogran", "Thrakk", "Urzag", "Borgul", "Krash", "Gorvak", "Rugnar", "Zhorak", "Vrogan", "Magrok"],
+    "femmes": ["Ghorza", "Murka", "Shagra", "Urzha", "Volga", "Brakka", "Dursha", "Kezra", "Orsha", "Grisha", "Yazka", "Rakha"],
+    "noms": ["Crocbrisé", "Poing-de-Fer", "Sang-Noir", "Hurlecroc", "Fendroc", "Ossecrâne", "Pierre-Dure", "Griffe-Rouge"]
+  },
+  "halfelin": {
+    "hommes": ["Bilbon", "Pippin", "Fredegar", "Milo", "Tobias", "Odon", "Bastien", "Fergus", "Lotho", "Wilbur", "Andwise", "Hamfast"],
+    "femmes": ["Rosie", "Primevère", "Bella", "Lobelia", "Marguerite", "Pervenche", "Myrtille", "Capucine", "Lila", "Pâquerette", "Mélilot", "Églantine"],
+    "noms": ["Bonbourg", "Piedléger", "Sacquet", "Fourré-Doux", "Brandebouc", "Tertre-Vert", "Miellat", "Chaudron"]
+  }
+}

@@ -1,0 +1,30 @@
+{
+ "template": "minecraft:iron_helmet",
+ "components": {
+  "minecraft:max_damage": 110,
+  "minecraft:repairable": {
+   "items": "hystoria:lingot_electrum"
+  },
+  "minecraft:attribute_modifiers": [
+   {
+    "type": "minecraft:armor",
+    "id": "minecraft:armor.helmet",
+    "amount": 2,
+    "operation": "add_value",
+    "slot": "head"
+   },
+   {
+    "type": "minecraft:armor_toughness",
+    "id": "minecraft:armor.helmet",
+    "amount": 0,
+    "operation": "add_value",
+    "slot": "head"
+   }
+  ],
+  "minecraft:equippable": {
+   "slot": "head",
+   "asset_id": "hystoria:electrum",
+   "equip_sound": "minecraft:item.armor.equip_gold"
+  }
+ }
+}

@@ -1,0 +1,8 @@
+{
+  "type": "neoforge:remove_features",
+  "biomes": "#hystoria:terres",
+  "features": "minecraft:lake_lava_surface",
+  "steps": [
+    "lakes"
+  ]
+}

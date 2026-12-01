@@ -1,0 +1,13 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "hystoria:steppe_brulee"
+  ],
+  "features": [
+    "hystoria:steppe_sable_rouge",
+    "hystoria:steppe_argile",
+    "hystoria:steppe_aiguilles",
+    "hystoria:steppe_squelettes"
+  ],
+  "step": "vegetal_decoration"
+}

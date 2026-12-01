@@ -1,0 +1,10 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "hystoria:steppe_brulee"
+  ],
+  "features": [
+    "hystoria:lieu_camp_orque"
+  ],
+  "step": "surface_structures"
+}

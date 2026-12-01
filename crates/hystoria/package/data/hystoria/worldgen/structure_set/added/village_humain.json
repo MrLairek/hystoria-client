@@ -1,0 +1,9 @@
+{
+  "sunrise:add_to": "minecraft:villages",
+  "structures": [
+    {
+      "structure": "hystoria:village_humain",
+      "weight": 1
+    }
+  ]
+}

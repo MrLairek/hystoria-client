@@ -1,0 +1,12 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "hystoria:bocage"
+  ],
+  "features": [
+    "hystoria:bocage_haies_vives",
+    "hystoria:bocage_murets",
+    "hystoria:bocage_champs"
+  ],
+  "step": "vegetal_decoration"
+}
