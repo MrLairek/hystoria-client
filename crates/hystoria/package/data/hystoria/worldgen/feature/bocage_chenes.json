@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:random_selector",
+  "default": "minecraft:oak_bees_002",
+  "features": [
+    {
+      "chance": 0.45,
+      "feature": "minecraft:fancy_oak_bees_002"
+    },
+    {
+      "chance": 0.03,
+      "feature": "minecraft:fallen_oak_tree"
+    }
+  ]
+}

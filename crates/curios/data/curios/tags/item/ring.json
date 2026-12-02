@@ -1,0 +1,17 @@
+{
+ "replace": false,
+ "values": [
+  "hystoria:bague_or_ambre",
+  "hystoria:bague_or_malachite",
+  "hystoria:bague_or_emeraude",
+  "hystoria:bague_or_diamant",
+  "hystoria:bague_argent_ambre",
+  "hystoria:bague_argent_malachite",
+  "hystoria:bague_argent_emeraude",
+  "hystoria:bague_argent_diamant",
+  "hystoria:bague_mythril_ambre",
+  "hystoria:bague_mythril_malachite",
+  "hystoria:bague_mythril_emeraude",
+  "hystoria:bague_mythril_diamant"
+ ]
+}

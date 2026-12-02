@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "hystoria:block/enclume"
+  },
+  "facing=east": {
+   "model": "hystoria:block/enclume",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "hystoria:block/enclume",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "hystoria:block/enclume",
+   "y": 270
+  }
+ }
+}

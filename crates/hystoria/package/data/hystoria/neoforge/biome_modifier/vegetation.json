@@ -1,0 +1,16 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "hystoria:bocage",
+    "hystoria:sylve_ancienne",
+    "hystoria:collines_verdoyantes",
+    "minecraft:taiga",
+    "minecraft:old_growth_spruce_taiga",
+    "minecraft:swamp",
+    "minecraft:windswept_forest"
+  ],
+  "features": [
+    "hystoria:foret_herbes"
+  ],
+  "step": "vegetal_decoration"
+}

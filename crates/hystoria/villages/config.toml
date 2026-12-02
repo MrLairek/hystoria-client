@@ -1,0 +1,44 @@
+taille = 10
+rayon = 116
+emplacements_vides = 16
+remplace = ["village_plains", "village_desert", "village_savanna", "village_snowy", "village_taiga"]
+
+[peuples.humain]
+biomes = ["minecraft:plains", "minecraft:sunflower_plains", "hystoria:bocage"]
+
+[peuples.elfe]
+biomes = ["minecraft:forest", "minecraft:birch_forest", "minecraft:old_growth_birch_forest", "minecraft:dark_forest", "hystoria:sylve_ancienne"]
+
+[peuples.demi_orc]
+biomes = ["minecraft:savanna", "minecraft:taiga", "minecraft:snowy_plains", "hystoria:steppe_brulee"]
+
+[peuples.halfelin]
+biomes = ["minecraft:meadow", "minecraft:flower_forest", "hystoria:collines_verdoyantes"]
+
+[metiers]
+maison = ""
+maison_2 = ""
+maison_3 = ""
+forge = "forgeron"
+auberge = "aubergiste"
+eglise = "pretre"
+teinture = "teinturier"
+tailleur_pierre = "tailleur"
+stand_tir = "archer"
+
+[poids]
+maison = 24
+maison_2 = 24
+maison_3 = 24
+teinture = 4
+auberge = 6
+stand_tir = 2
+tailleur_pierre = 4
+forge = 2
+eglise = 2
+chemin_droit = 24
+croisement = 3
+te = 3
+virage_gauche = 3
+virage_droite = 3
+chemin_charette = 2

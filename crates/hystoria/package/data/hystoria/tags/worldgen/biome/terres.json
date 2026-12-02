@@ -1,0 +1,26 @@
+{
+  "values": [
+    "hystoria:bocage",
+    "hystoria:champs_basalte",
+    "hystoria:collines_verdoyantes",
+    "hystoria:foret_calcinee",
+    "hystoria:plaines_cendre",
+    "hystoria:steppe_brulee",
+    "hystoria:sylve_ancienne",
+    "minecraft:eroded_badlands",
+    "minecraft:frozen_peaks",
+    "minecraft:grove",
+    "minecraft:jagged_peaks",
+    "minecraft:old_growth_spruce_taiga",
+    "minecraft:snowy_plains",
+    "minecraft:snowy_slopes",
+    "minecraft:snowy_taiga",
+    "minecraft:stony_peaks",
+    "minecraft:swamp",
+    "minecraft:taiga",
+    "minecraft:windswept_forest",
+    "minecraft:windswept_gravelly_hills",
+    "minecraft:windswept_hills",
+    "minecraft:windswept_savanna"
+  ]
+}

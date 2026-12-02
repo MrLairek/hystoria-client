@@ -1,0 +1,10 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#hystoria:terres",
+  "features": [
+    "hystoria:lieu_tour",
+    "hystoria:lieu_cercle",
+    "hystoria:lieu_campement"
+  ],
+  "step": "surface_structures"
+}

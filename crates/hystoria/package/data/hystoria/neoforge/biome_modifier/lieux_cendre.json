@@ -1,0 +1,13 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "hystoria:plaines_cendre",
+    "hystoria:foret_calcinee",
+    "hystoria:champs_basalte"
+  ],
+  "features": [
+    "hystoria:lieu_camp_orque",
+    "hystoria:steppe_squelettes"
+  ],
+  "step": "surface_structures"
+}

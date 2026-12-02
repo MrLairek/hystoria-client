@@ -1,0 +1,17 @@
+{
+ "replace": false,
+ "values": [
+  "hystoria:collier_or_ambre",
+  "hystoria:collier_or_malachite",
+  "hystoria:collier_or_emeraude",
+  "hystoria:collier_or_diamant",
+  "hystoria:collier_argent_ambre",
+  "hystoria:collier_argent_malachite",
+  "hystoria:collier_argent_emeraude",
+  "hystoria:collier_argent_diamant",
+  "hystoria:collier_mythril_ambre",
+  "hystoria:collier_mythril_malachite",
+  "hystoria:collier_mythril_emeraude",
+  "hystoria:collier_mythril_diamant"
+ ]
+}

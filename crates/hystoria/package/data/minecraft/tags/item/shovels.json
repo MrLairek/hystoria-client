@@ -1,0 +1,10 @@
+{
+ "replace": false,
+ "values": [
+  "hystoria:pelle_argent",
+  "hystoria:pelle_electrum",
+  "hystoria:pelle_acier_trempe",
+  "hystoria:pelle_mythril",
+  "hystoria:pelle_mythril_argent"
+ ]
+}

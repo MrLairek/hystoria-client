@@ -1,0 +1,9 @@
+{
+  "breche.eclair": {
+    "sounds": [
+      "hystoria:breche/eclair1",
+      "hystoria:breche/eclair2"
+    ],
+    "subtitle": "subtitles.hystoria.breche.eclair"
+  }
+}

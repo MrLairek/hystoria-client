@@ -1,0 +1,17 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "minecraft:snowy_plains",
+    "minecraft:snowy_taiga",
+    "minecraft:snowy_slopes",
+    "minecraft:grove",
+    "minecraft:frozen_peaks",
+    "minecraft:jagged_peaks"
+  ],
+  "features": [
+    "hystoria:givre_pics",
+    "hystoria:givre_arbres",
+    "hystoria:givre_mines"
+  ],
+  "step": "vegetal_decoration"
+}

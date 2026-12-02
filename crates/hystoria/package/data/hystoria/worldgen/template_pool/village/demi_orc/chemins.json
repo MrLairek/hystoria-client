@@ -1,0 +1,59 @@
+{
+  "fallback": "hystoria:village/demi_orc/fin_chemins",
+  "elements": [
+    {
+      "weight": 2,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "hystoria:village/demi_orc/chemins/chemin_charette",
+        "projection": "terrain_matching",
+        "processors": "hystoria:village/chemin"
+      }
+    },
+    {
+      "weight": 24,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "hystoria:village/demi_orc/chemins/chemin_droit",
+        "projection": "terrain_matching",
+        "processors": "hystoria:village/chemin"
+      }
+    },
+    {
+      "weight": 3,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "hystoria:village/demi_orc/chemins/croisement",
+        "projection": "terrain_matching",
+        "processors": "hystoria:village/chemin"
+      }
+    },
+    {
+      "weight": 3,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "hystoria:village/demi_orc/chemins/te",
+        "projection": "terrain_matching",
+        "processors": "hystoria:village/chemin"
+      }
+    },
+    {
+      "weight": 3,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "hystoria:village/demi_orc/chemins/virage_droite",
+        "projection": "terrain_matching",
+        "processors": "hystoria:village/chemin"
+      }
+    },
+    {
+      "weight": 3,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "hystoria:village/demi_orc/chemins/virage_gauche",
+        "projection": "terrain_matching",
+        "processors": "hystoria:village/chemin"
+      }
+    }
+  ]
+}

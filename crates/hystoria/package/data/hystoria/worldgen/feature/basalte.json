@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:disk",
+  "half_height": 1,
+  "radius": {
+    "type": "minecraft:uniform",
+    "min_inclusive": 3,
+    "max_inclusive": 7
+  },
+  "state_provider": {
+    "id": "minecraft:basalt"
+  },
+  "target": {
+    "type": "minecraft:matching_blocks",
+    "blocks": [
+      "minecraft:terracotta",
+      "minecraft:red_sand",
+      "minecraft:orange_terracotta",
+      "minecraft:red_terracotta",
+      "minecraft:white_terracotta",
+      "minecraft:brown_terracotta",
+      "minecraft:yellow_terracotta",
+      "minecraft:light_gray_terracotta",
+      "minecraft:grass_block",
+      "minecraft:dirt"
+    ]
+  }
+}

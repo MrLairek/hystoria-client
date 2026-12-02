@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "hystoria:block/haute_forge_haut",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "hystoria:block/haute_forge_haut",
+   "y": 270
+  },
+  "facing=east": {
+   "model": "hystoria:block/haute_forge_haut",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "hystoria:block/haute_forge_haut"
+  }
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "replace": false,
+ "values": [
+  "hystoria:bracelet_or_ambre",
+  "hystoria:bracelet_or_malachite",
+  "hystoria:bracelet_or_emeraude",
+  "hystoria:bracelet_or_diamant",
+  "hystoria:bracelet_argent_ambre",
+  "hystoria:bracelet_argent_malachite",
+  "hystoria:bracelet_argent_emeraude",
+  "hystoria:bracelet_argent_diamant",
+  "hystoria:bracelet_mythril_ambre",
+  "hystoria:bracelet_mythril_malachite",
+  "hystoria:bracelet_mythril_emeraude",
+  "hystoria:bracelet_mythril_diamant"
+ ]
+}

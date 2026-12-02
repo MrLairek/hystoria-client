@@ -1,0 +1,30 @@
+{
+ "template": "minecraft:iron_leggings",
+ "components": {
+  "minecraft:max_damage": 375,
+  "minecraft:repairable": {
+   "items": "hystoria:lingot_acier_trempe"
+  },
+  "minecraft:attribute_modifiers": [
+   {
+    "type": "minecraft:armor",
+    "id": "minecraft:armor.leggings",
+    "amount": 5,
+    "operation": "add_value",
+    "slot": "legs"
+   },
+   {
+    "type": "minecraft:armor_toughness",
+    "id": "minecraft:armor.leggings",
+    "amount": 1,
+    "operation": "add_value",
+    "slot": "legs"
+   }
+  ],
+  "minecraft:equippable": {
+   "slot": "legs",
+   "asset_id": "hystoria:acier_trempe",
+   "equip_sound": "minecraft:item.armor.equip_iron"
+  }
+ }
+}

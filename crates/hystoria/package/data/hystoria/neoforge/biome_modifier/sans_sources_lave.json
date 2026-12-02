@@ -1,0 +1,16 @@
+{
+  "type": "neoforge:remove_features",
+  "biomes": [
+    "minecraft:taiga",
+    "minecraft:old_growth_spruce_taiga",
+    "minecraft:snowy_taiga",
+    "minecraft:swamp",
+    "minecraft:windswept_forest",
+    "minecraft:windswept_savanna",
+    "minecraft:snowy_plains"
+  ],
+  "features": "minecraft:spring_lava",
+  "steps": [
+    "fluid_springs"
+  ]
+}
